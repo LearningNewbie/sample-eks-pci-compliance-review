@@ -54,12 +54,12 @@ Test IDs use the file prefix: `SEL-*` (selection.yaml), `WF-*` (workflow.yaml),
 
 | Reference file | Governs | Test ID |
 |----------------|---------|---------|
-| `references/checks.md` | Pillar→file map, ID ranges, 67 total, CDE-scope concept, read one pillar at a time | REF-01 |
-| `references/pillars/namespace-isolation.md` | NS1-NS8 grading | REF-02 |
-| `references/pillars/pod-security.md` | PS1-PS12 grading (privileged/hostPath = Critical) | REF-03 |
+| `references/checks.md` | Pillar→file map, ID ranges, 73 total, CDE-scope concept, read one pillar at a time | REF-01 |
+| `references/pillars/namespace-isolation.md` | NS1-NS9 grading | REF-02 |
+| `references/pillars/pod-security.md` | PS1-PS14 grading (privileged/hostPath = Critical) | REF-03 |
 | `references/pillars/scheduling-isolation.md` | SI1-SI5 taints/tolerations/affinity | REF-04 |
-| `references/pillars/network-segmentation.md` | NET1-NET9 default-deny etc. | REF-05 |
-| `references/pillars/storage-isolation.md` | ST1-ST6 encryption; EBS-KMS-alone caveat | REF-06 |
+| `references/pillars/network-segmentation.md` | NET1-NET11 default-deny etc. | REF-05 |
+| `references/pillars/storage-isolation.md` | ST1-ST7 encryption; EBS-KMS-alone caveat | REF-06 |
 | `references/pillars/iam-isolation.md` | IAM1-IAM9 IRSA/least-privilege/MFA | REF-07 |
 | `references/pillars/logging-monitoring.md` | LOG1-LOG10 control-plane logs/retention | REF-08 |
 | `references/pillars/vulnerability-management.md` | VUL1-VUL8 ECR/Inspector/pinned tags | REF-09 |

@@ -30,12 +30,12 @@ Read each file only when running that pillar's checks:
 | Pillar | File | Check IDs | Count | PCI DSS Requirements |
 |--------|------|-----------|-------|---------------------|
 | Namespace Isolation | [`pillars/namespace-isolation.md`](pillars/namespace-isolation.md) | NS1-NS9 | 9 | 1.4.1, 2.2.1, 7.2.5 |
-| Pod Security Controls | [`pillars/pod-security.md`](pillars/pod-security.md) | PS1-PS14 | 14 | 2.2, 2.2.1, 2.2.3, 2.2.6, 10.4, 11.5.1, 11.5.2 |
+| Pod Security Controls | [`pillars/pod-security.md`](pillars/pod-security.md) | PS1-PS14 | 14 | 2.2, 2.2.1, 2.2.3, 2.2.6, 10.4, 11.5.1 |
 | Scheduling & Node Isolation | [`pillars/scheduling-isolation.md`](pillars/scheduling-isolation.md) | SI1-SI5 | 5 | 2.2.3, 2.2.6 |
 | Network Segmentation | [`pillars/network-segmentation.md`](pillars/network-segmentation.md) | NET1-NET11 | 11 | 1.3.2, 1.4.1, 1.4.2, 1.4.4, 2.2 |
-| Storage Isolation | [`pillars/storage-isolation.md`](pillars/storage-isolation.md) | ST1-ST7 | 7 | 3.5.1.2 |
-| IAM Isolation | [`pillars/iam-isolation.md`](pillars/iam-isolation.md) | IAM1-IAM9 | 9 | 7.2.5, 7.3.3, 8 |
-| Logging, Monitoring & Audit | [`pillars/logging-monitoring.md`](pillars/logging-monitoring.md) | LOG1-LOG10 | 10 | 10.2.1, 10.2.2, 10.3.1-10.3.4, 10.4, 11.5.1 |
+| Storage Isolation | [`pillars/storage-isolation.md`](pillars/storage-isolation.md) | ST1-ST7 | 7 | 2.2.3, 2.2.6, 3.5.1, 3.5.1.2, 3.6.1 |
+| IAM Isolation | [`pillars/iam-isolation.md`](pillars/iam-isolation.md) | IAM1-IAM9 | 9 | 7.2.5, 7.3.1, 7.3.2, 8.4.1, 8.4.2, 8.6.3 |
+| Logging, Monitoring & Audit | [`pillars/logging-monitoring.md`](pillars/logging-monitoring.md) | LOG1-LOG10 | 10 | 10.2.1, 10.2.2, 10.3.1-10.3.4, 10.4, 10.5.1, 11.5.1 |
 | Vulnerability Management | [`pillars/vulnerability-management.md`](pillars/vulnerability-management.md) | VUL1-VUL8 | 8 | 2.2, 6.2.3, 6.2.4, 6.3.1, 6.3.3 |
 
 **Total baseline checks: 73**

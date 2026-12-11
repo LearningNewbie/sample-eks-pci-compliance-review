@@ -11,6 +11,9 @@
         "eks:ListAssociatedAccessPolicies",
         "eks:DescribeAccessEntry",
         "eks:ListNodegroups",
+        "eks:ListAddons",
+        "eks:DescribeAddon",
+        "eks:ListPodIdentityAssociations",
         "eks:DescribeNodegroup"
       ],
       "Resource": "*"

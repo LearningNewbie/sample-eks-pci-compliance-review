@@ -2,7 +2,7 @@
 
 Focus: Pod Security Standards (PSS) and container hardening to enforce secure configuration baselines on EKS workloads in PCI DSS environments. Grade each check PASS / FAIL / N/A with evidence, severity, and PCI DSS requirement mapping.
 
-PCI DSS anchor: Requirement 2.2 (secure configuration hardening), Requirement 2.2.1 (single purpose/function), Requirement 2.2.3 (primary functions with different security levels on separate systems), Requirement 2.2.6 (system security parameters configured to prevent misuse), Requirement 10.4 (audit logs reviewed), Requirement 11.5.1 (intrusion detection), Requirement 11.5.2 (change detection).
+PCI DSS anchor: Requirement 2.2 (secure configuration hardening), Requirement 2.2.1 (single purpose/function), Requirement 2.2.3 (primary functions with different security levels on separate systems), Requirement 2.2.6 (system security parameters configured to prevent misuse), Requirement 10.4 (audit logs reviewed), Requirement 11.5.1 (intrusion detection).
 
 Reference: [Building PCI DSS-Compliant Architectures on Amazon EKS — §2 Pod Security Controls](https://aws.amazon.com/blogs/containers/building-pci-dss-compliant-architectures-on-amazon-eks/)
 
