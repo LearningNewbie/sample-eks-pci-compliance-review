@@ -54,10 +54,12 @@ One table per pillar — every check (PASS, FAIL, N/A) with observed evidence:
 |----------|------------|--------|-------------|--------------------------|
 
 ## 6. What Was Not Assessed
-Checks marked N/A due to access denial, missing data, or non-applicability:
+Checks marked N/A due to access denial, missing data, or non-applicability. Name the role, resource or command that blocked each one. Checks that could not inspect their object (for example IAM2/IAM3 when a CDE role does not exist, is in another account, or access is denied) are listed here as **not evaluated** with a manual-review follow-up, because the object may carry the risk the check looks for:
 
 | Check ID | Reason | Follow-up Action |
 |----------|--------|-----------------|
+
+Advisories: list PASS results that carry a caution (for example LOG5 with unlimited retention) as `Check ID | Advisory`.
 
 ## 7. PCI DSS Requirement Coverage
 Crosswalk showing which PCI DSS requirements are covered by the review:

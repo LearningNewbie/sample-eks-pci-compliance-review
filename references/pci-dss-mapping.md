@@ -15,7 +15,7 @@ This document maps PCI DSS v4.0 requirements to the specific checks in this skil
 
 | Sub-Requirement | Description | Covered By |
 |----------------|-------------|------------|
-| 2.2 | System components configured securely | PS1, PS3, PS4, PS5, PS6, PS13, PS14, NET4, VUL4 |
+| 2.2 | System components configured securely | PS1, PS3, PS4, PS5, PS6, PS13, PS14, NET4, ST5, VUL4 |
 | 2.2.1 | Single purpose, resource limits | NS4, NS5, PS1 |
 | 2.2.3 | Primary functions with different security levels separated | PS7, SI1, SI2, SI5, ST4 |
 | 2.2.6 | Security parameters prevent misuse | NS8, PS8, PS9, PS10, PS11, PS13, SI3, SI4, ST3 |
@@ -25,7 +25,7 @@ This document maps PCI DSS v4.0 requirements to the specific checks in this skil
 | Sub-Requirement | Description | Covered By |
 |----------------|-------------|------------|
 | 3.5.1 | Render PAN unreadable anywhere it is stored | ST1, ST2, ST6, ST7 |
-| 3.5.1.2 | Disk-level or partition-level encryption is used only on removable media, or PAN is also rendered unreadable by another mechanism | ST1, ST2, ST5 (partial; **manual attestation required**, see note below) |
+| 3.5.1.2 | Disk-level or partition-level encryption is used only on removable media, or PAN is also rendered unreadable by another mechanism | ST1, ST2 (**manual attestation required**, see note below) |
 | 3.6.1 | Procedures protect cryptographic keys used to protect stored account data | ST7 |
 
 > **3.5.1.2 note:** EBS, EFS or KMS encryption is disk-level encryption. For non-removable media, PAN must also be rendered unreadable by another mechanism (for example application-level tokenization or encryption). This skill cannot observe that mechanism, so a requirement 3.5.1.2 roll-up is at most "Partially supported (needs manual evidence)".
@@ -74,7 +74,7 @@ This document maps PCI DSS v4.0 requirements to the specific checks in this skil
 | Sub-Requirement | Description | Covered By |
 |----------------|-------------|------------|
 | 11.5.1 | Intrusion detection/prevention | PS12, LOG7 |
-| 11.5.2 | Change-detection mechanism for critical files | **Not covered** (manual attestation). PSA enforcement is prevention, not change detection. |
+| 11.5.2 | Change-detection mechanism for critical files | None (manual attestation). PSA enforcement is prevention, not change detection, so it is not mapped to PS1. |
 
 ## Requirements NOT Covered by This Skill
 
@@ -93,4 +93,13 @@ The following PCI DSS requirements are **out of scope** for this EKS infrastruct
 When producing the report's §7 PCI DSS Requirement Coverage section:
 1. List each PCI DSS requirement from this crosswalk
 2. For each, show the check IDs that cover it
-3. Roll up the results: if ANY covering check FAILs → "Gap identified"; else if ALL covering checks are N/A → "Not assessed"; else if some covering checks PASS and the rest are N/A → "Partially assessed (some checks N/A)"; else if ALL covering checks PASS and the requirement has a manual-attestation note (3.5.1.2, 11.5.2) → "Partially supported (needs manual evidence)"; else if ALL covering checks PASS → "Supported"
+3. Roll up each requirement from the results of its covering checks. Use the first row that matches:
+
+| Covering checks | Result |
+|-----------------|--------|
+| None (manual attestation only, e.g. 11.5.2) | Not assessed (manual attestation) |
+| Any FAIL | Gap identified |
+| All N/A | Not assessed |
+| Some PASS, the rest N/A | Partially assessed (some checks N/A) |
+| All PASS and the requirement has a manual-attestation note (3.5.1.2) | Partially supported (needs manual evidence) |
+| All PASS | Supported |
