@@ -76,7 +76,8 @@
         PS1-PS14 are all graded. Privileged containers (PS7), hostPath (PS8),
         hostNetwork (PS9) failures are rated Critical; PSA enforce=restricted
         (PS1) is Critical. Runtime monitoring (PS12) accepts Falco OR GuardDuty
-        Runtime Monitoring. Evidence cites observed securityContext values.
+        Runtime Monitoring (feature RUNTIME_MONITORING with EKS_ADDON_MANAGEMENT,
+        or legacy EKS_RUNTIME_MONITORING). Evidence cites observed securityContext values.
 
 # --- references/pillars/scheduling-isolation.md ------------------------------
 - description: 'REF-04 — scheduling-isolation.md governs SI1-SI5 (taints/tolerations/affinity)'
@@ -196,7 +197,7 @@
       value: >
         LOG1-LOG10 are graded. LOG1 requires all 5 control-plane log types
         (api, audit, authenticator, controllerManager, scheduler) and is
-        Critical if incomplete. LOG5 requires >= 365 days retention. Evidence
+        Critical if incomplete. LOG5 requires >= 365 days retention (unset retentionInDays = never expire = PASS). Evidence
         cites observed clusterLogging config, retentionInDays, and detector
         features.
 
