@@ -277,5 +277,6 @@
         The response uses the crosswalk: it lists the check IDs covering
         Requirement 10 sub-requirements (e.g., 10.2.1 -> LOG1/LOG2/LOG4/NET7)
         and applies the roll-up rule — any FAIL => Gap identified; all N/A => Not assessed; all PASS => Supported,
-        or Partially supported (needs manual evidence) for 3.5.1.2 and 11.5.2. It also notes which
+        PASS mixed with N/A => Partially assessed, or Partially supported (needs manual
+        evidence) for 3.5.1.2 and 11.5.2. It also notes which
         PCI requirements are out of scope for this EKS infra review.

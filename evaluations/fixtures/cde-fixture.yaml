@@ -152,6 +152,8 @@ roleRef:
   apiGroup: rbac.authorization.k8s.io
 ---
 # Encrypted StorageClass (ST2 pass): gp3 with encryption + KMS.
+# EKS Auto Mode uses provisioner `ebs.csi.eks.amazonaws.com`; on an Auto Mode cluster change
+# `provisioner` below, otherwise the PVC never binds (ST2 still grades from the StorageClass).
 apiVersion: storage.k8s.io/v1
 kind: StorageClass
 metadata:

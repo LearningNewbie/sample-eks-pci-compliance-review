@@ -66,8 +66,8 @@ This document maps PCI DSS v4.0 requirements to the specific checks in this skil
 | 10.3.2 | Audit logs protected from modification | LOG9 |
 | 10.3.3 | Audit log files promptly backed up to a secure central log server | LOG1, LOG3 (logs are delivered to CloudWatch Logs) |
 | 10.3.4 | File integrity monitoring or change detection on audit logs | LOG2 (CloudTrail log file validation) |
-| 10.5.1 | Audit log history retained at least 12 months, 3 months immediately available | LOG5 |
 | 10.4 | Audit logs reviewed for anomalies | PS2, PS12, LOG8, LOG10 |
+| 10.5.1 | Audit log history retained at least 12 months, 3 months immediately available | LOG5 |
 
 ## Requirement 11: Test Security of Systems and Networks Regularly
 
@@ -93,4 +93,4 @@ The following PCI DSS requirements are **out of scope** for this EKS infrastruct
 When producing the report's §7 PCI DSS Requirement Coverage section:
 1. List each PCI DSS requirement from this crosswalk
 2. For each, show the check IDs that cover it
-3. Roll up the results: if ANY covering check FAILs → "Gap identified"; else if ALL covering checks are N/A → "Not assessed"; else if ALL covering checks PASS and the requirement has a manual-attestation note (3.5.1.2, 11.5.2) → "Partially supported (needs manual evidence)"; else if ALL covering checks PASS → "Supported"
+3. Roll up the results: if ANY covering check FAILs → "Gap identified"; else if ALL covering checks are N/A → "Not assessed"; else if some covering checks PASS and the rest are N/A → "Partially assessed (some checks N/A)"; else if ALL covering checks PASS and the requirement has a manual-attestation note (3.5.1.2, 11.5.2) → "Partially supported (needs manual evidence)"; else if ALL covering checks PASS → "Supported"

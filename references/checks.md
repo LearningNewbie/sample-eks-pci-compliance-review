@@ -16,6 +16,7 @@ Every check has a **CDE Scope** value that determines where it applies:
 When a kubectl command or AWS CLI call returns an access denied or authorization error:
 - Mark the dependent check(s) as **N/A** with observation: "Unable to assess — access denied on {command}. Manual verification recommended."
 - Include a dedicated "Access Limitations" section in the report
+- Distinguish "not enabled" from "not allowed to look": a service error saying the account is not subscribed or the feature is not enabled (for example Security Hub `InvalidAccessException`) is evidence the control is missing, so grade FAIL. Only authorization errors (AccessDenied, UnauthorizedOperation) are N/A
 - Never silently skip checks — every check MUST have a definitive PASS, FAIL, or N/A
 
 ### PCI DSS Requirement Mapping
