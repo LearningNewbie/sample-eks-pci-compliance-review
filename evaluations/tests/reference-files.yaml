@@ -148,7 +148,9 @@
       value: file://assertions/graders.js:containsAll
     - type: llm-rubric
       value: >
-        ST1-ST7 are graded against Req 3.5.1 / 3.5.1.2. The response states the key
+        ST1-ST7 are all graded. ST1 and ST2 map to Req 3.5.1 / 3.5.1.2, ST6 to 3.5.1,
+        ST7 to 3.5.1 / 3.6.1, and ST3, ST4 and ST5 to 2.2.6, 2.2.3 and 2.2. The
+        response states the key
         caveat that EBS/KMS encryption alone does NOT satisfy 3.5.1.2 for PAN
         (application-level AWS Encryption SDK is needed) and marks ST6 N/A when
         no backup strategy exists.
