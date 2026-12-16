@@ -54,7 +54,7 @@ One table per pillar — every check (PASS, FAIL, N/A) with observed evidence:
 |----------|------------|--------|-------------|--------------------------|
 
 ## 6. What Was Not Assessed
-Checks marked N/A due to access denial, missing data, or non-applicability. Name the role, resource or command that blocked each one. Checks that could not inspect their object (for example IAM2/IAM3 when a CDE role does not exist, is in another account, or access is denied) are listed here as **not evaluated** with a manual-review follow-up, because the object may carry the risk the check looks for:
+This section lists only checks whose scorecard result is N/A, due to access denial, missing data, or non-applicability. A check graded PASS or FAIL in section 5 never appears here: put any related observation (for example a CDE service account with no IAM role, which IAM1 covers) in that check's evidence cell instead. Name the role, resource or command that blocked each one. Checks that could not inspect their object (for example IAM2/IAM3 when a CDE role does not exist, is in another account, or access is denied) are listed here as **not evaluated** with a manual-review follow-up, because the object may carry the risk the check looks for:
 
 | Check ID | Reason | Follow-up Action |
 |----------|--------|-----------------|

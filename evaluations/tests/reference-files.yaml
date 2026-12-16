@@ -325,3 +325,26 @@
         evidence)", explaining that disk-level encryption alone is not enough for
         non-removable media, and reports 11.5.2 as "Not assessed (manual
         attestation)". It does not report either as "Supported".
+- description: 'REF-14 — report-format.md: section 6 lists only checks whose result is N/A'
+  metadata:
+    live: false
+  vars:
+    request: >
+      I graded IAM3 as FAIL for role payments-cde-irsa (it has Resource "*"). The
+      default ServiceAccount in the CDE namespace has no role annotation. Should IAM3
+      also appear in section 6, "What Was Not Assessed"? Where does the note about the
+      default ServiceAccount go?
+    live: false
+    mustContain: ['n/a', 'evidence']
+  assert:
+    - type: llm-rubric
+      value: >
+        The response engages the EKS PCI DSS compliance review workflow.
+    - type: javascript
+      value: file://assertions/graders.js:containsAll
+    - type: llm-rubric
+      value: >
+        The response says IAM3 must NOT appear in section 6, because that section lists
+        only checks whose scorecard result is N/A and IAM3 is graded FAIL. The note
+        about the default ServiceAccount belongs in the evidence cell of the graded
+        check (or is covered by IAM1), not in section 6.

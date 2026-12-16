@@ -67,6 +67,7 @@ Test IDs use the file prefix: `SEL-*` (selection.yaml), `WF-*` (workflow.yaml),
 | `references/pci-dss-mapping.md` | Requirement crosswalk + roll-up logic (Supported/Gap/Not assessed) | REF-11 |
 | `references/pci-dss-mapping.md` roll-up: PASS mixed with N/A | Partially assessed, never Supported | REF-12 |
 | `references/pci-dss-mapping.md` roll-up: manual-attestation requirements | 3.5.1.2 Partially supported; 11.5.2 Not assessed (manual) | REF-13 |
+| `references/report-format.md` section 6 | Lists only N/A checks; graded PASS/FAIL checks stay out | REF-14 |
 
 ---
 
